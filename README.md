@@ -6,6 +6,7 @@
 
 \<br/>
 
+
 \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Full-Stack+Developer;AI+%26+Machine+Learning+Enthusiast;Robotics+%26+IoT+Explorer;Building+Ideas+Into+Reality](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=22\&pause=1000\&color=00D9FF\&center=true\&vCenter=true\&width=650\&lines=Full-Stack+Developer;AI+%26+Machine+Learning+Enthusiast;Robotics+%26+IoT+Explorer;Building+Ideas+Into+Reality)" alt="Typing SVG"/>
 
 \<br/>
