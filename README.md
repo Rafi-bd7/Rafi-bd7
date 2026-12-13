@@ -178,6 +178,25 @@
 
 ---
 
+<!-- ================= 3D CONTRIBUTION & SNAKE ================= -->
+<h2 align="center">🧊 3D CONTRIBUTION SKYLINE &amp; SNAKE</h2>
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-green.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-green-animate.svg" />
+    <img alt="3D Contribution Graph" src="./profile-3d-contrib/profile-night-green.svg" width="100%" />
+  </picture>
+  <br/><br/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rafi-bd7/Rafi-bd7/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Rafi-bd7/Rafi-bd7/output/github-contribution-grid-snake.svg" />
+    <img alt="GitHub Contribution Snake Animation" src="https://raw.githubusercontent.com/Rafi-bd7/Rafi-bd7/output/github-contribution-grid-snake-dark.svg" width="100%" />
+  </picture>
+</div>
+
+---
+
 <!-- ================= ANALYTICS ================= -->
 <h2 align="center">📊 GITHUB ANALYTICS</h2>
 
@@ -207,7 +226,7 @@
 
 ---
 
-<!-- ================= CONNECT ================= -->
+<!-- ================= CONNECT & WAVING FOOTER ================= -->
 <h2 align="center">🌐 LET'S CONNECT</h2>
 
 <p align="center">
@@ -228,4 +247,5 @@
   <h3>💡 BUILD • INNOVATE • AUTOMATE</h3>
   <p><i>Turning ideas into intelligent solutions.</i></p>
   <p><b>Thanks for visiting my profile! ⭐</b></p>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d2235,50:006d32,100:00D9FF&height=120&section=footer&text=Thanks%20for%20visiting!&fontSize=24&fontColor=ffffff&fontAlignY=70" width="100%" alt="Waving Footer"/>
 </div>
